@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="css/style.css" class="css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-zinc-900 text-white min-h-screen">
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+    <!-- Navbar -->
+    <nav class="border-b border-zinc-800 glass-panel sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-4">
+            <h1 class="text-3xl font-bold">
+                Typing Test
+            </h1>
+
+            <button id="nav-toggle" aria-controls="nav-links" aria-expanded="false"
+                class="md:hidden inline-flex items-center justify-center rounded-2xl border border-white/10 bg-white/5 p-3 text-white transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-blue-500/40">
+                <span class="sr-only">Open navigation menu</span>
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16"></path>
+                </svg>
+            </button>
+
+            <div id="nav-links" class="hidden w-full md:flex md:w-auto md:items-center md:justify-end flex-wrap gap-6 text-sm text-slate-200">
+                <a href="/dashboard.html" class="hover:text-blue-400 transition">Dashboard</a>
+                <a href="/test.html" class="hover:text-blue-400 transition">Test</a>
+                <button id="logoutBtn" class="bg-red-600 px-5 py-2 rounded-xl hover:bg-red-700 transition">
+                    Logout
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Section -->
+    <div class="max-w-4xl mx-auto px-6 py-12">
+        <div class=" glass-panel rounded-3xl p-10 border border-zinc-800  ">
+            <!-- Avatar -->
+            <div class="flex flex-col items-center">
+                <div class="w-28 h-28 rounded-full bg-blue-600 flex items-center justify-center text-5xl font-bold" id="avatar">
+                    G
+                </div>
+
+                <h2 id="username" class="text-3xl font-bold mt-5">
+                    Loading...
+                </h2>
+            </div>
+
+            <!-- User Info -->
+            <div class="grid md:grid-cols-2 gap-6 mt-10">
+                <div class=" glass-panel p-6 rounded-2xl">
+                    <p class="text-zinc-400">
+                        Email
+                    </p>
+
+                    <h3 id="email" class="text-xl mt-2">
+                        Loading...
+                    </h3>
+                </div>
+
+                <div class="glass-panel p-6 rounded-2xl">
+                    <p class="text-zinc-400">
+                        Joined
+                    </p>
+
+                    <h3 id="joinedDate" class="text-xl mt-2">
+                        Loading...
+                    </h3>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="mt-10">
+                <h3 class="text-2xl font-bold mb-5">
+                    Statistics
+                </h3>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class=" glass-panel rounded-2xl p-6 text-center">
+                        <p class="text-zinc-400">
+                            Total Tests
+                        </p>
+
+                        <h3 id="totalTests" class="text-4xl font-bold mt-3">
+                            --
+                        </h3>
+                    </div>
+
+                    <div class="glass-panel rounded-2xl p-6 text-center ">
+                        <p class="text-zinc-400">
+                            Best WPM
+                        </p>
+
+                        <h3 id="bestWpm" class="text-4xl font-bold mt-3">
+                            --
+                        </h3>
+                    </div>
+
+                    <div class="glass-panel rounded-2xl p-6 text-center">
+                        <p class="text-zinc-400">
+                            Best Accuracy
+                        </p>
+
+                        <h3 id="bestAccuracy" class="text-4xl font-bold mt-3">
+                            --
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/profile.js"></script>
+</body>
+
+</html>

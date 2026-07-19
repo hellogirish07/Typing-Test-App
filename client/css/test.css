@@ -1,0 +1,21 @@
+#textDisplay::-webkit-scrollbar {
+    display: none;
+}
+
+@keyframes popup {
+
+    from {
+        transform: scale(.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
+#textDisplay::-webkit-scrollbar {
+    display: none;
+}

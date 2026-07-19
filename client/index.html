@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Test App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-typing-app text-white min-h-screen overflow-x-hidden">
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+    <div class="page-shell">
+        <!-- Navbar -->
+        <nav class="glass-panel py-4 sticky top-0 z-50">
+            <div class="container mx-auto flex flex-wrap justify-between items-center gap-4 px-4">
+                <div>
+                    <h1 class="text-2xl font-semibold tracking-wide">Typing Test App</h1>
+                </div>
+                <button id="nav-toggle" aria-controls="nav-links" aria-expanded="false"
+                    class="md:hidden inline-flex items-center justify-center rounded-2xl border border-white/10 bg-white/5 p-3 text-white transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-blue-500/40">
+                    <span class="sr-only">Open navigation menu</span>
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 7h16M4 12h16M4 17h16"></path>
+                    </svg>
+                </button>
+                <div id="nav-links"
+                    class="hidden w-full md:flex md:w-auto md:items-center md:justify-end flex-wrap gap-4 text-sm text-slate-200">
+                    <a href="#home" class="transition hover:text-white">Home</a>
+                    <a href="#about" class="transition hover:text-white">About</a>
+                    <a href="#features" class="transition hover:text-white">Features</a>
+                    <a href="#contact" class="transition hover:text-white">Contact</a>
+                    <a href="#home"
+                        class="glass-button inline-flex items-center justify-center rounded-2xl bg-[#1c91ee] px-5 py-2 text-white shadow-[0_15px_35px_rgba(59,130,246,0.16)] transition hover:bg-blue-500/35">
+                        Try It Out
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero-section flex flex-col justify-center mx-auto px-4 py-12 " id="home">
+            <div class="mx-8 flex flex-col-reverse md:flex-row md:flex-row sm:justify-center sm:items-center gap-6">
+                <div class="content">
+                    <h1 class="mt-6 text-5xl text-center md:text-left font-bold leading-tight md:text-7xl">Train your speed, accuracy, and
+                        confidence.</h1>
+                    <p class="mt-5 text-zinc-300 text-center md:text-left text-lg md:text-2xl max-w-2xl">A smooth, modern typing experience built
+                        to help you improve quickly with clean progress tracking and feedback.</p>
+
+                    <div class="flex flex-col gap-4 sm:flex-row sm:items-center mt-5">
+                        <a href="login.html"
+                            class="glass-button inline-flex justify-center rounded-3xl bg-[#1c91ee] px-8 py-3 text-base font-semibold text-white shadow-lg shadow-slate-900/10 transition hover:bg-blue-500/35">Login</a>
+                        <a href="register.html"
+                            class="glass-button inline-flex justify-center rounded-3xl bg-white px-8 py-3 text-slate-900 font-semibold text-slate-100 transition hover:bg-slate-800/90 hover:text-white">Register</a>
+                    </div>
+                </div>
+
+                <div class="logo-box">
+                    <img src="assets/Main_Logo_Dark_1.png" alt="Typing Test App Logo" class="logo-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="py-14" id="about">
+            <div class="container mx-auto px-4">
+                <div class="glass-panel p-10 text-center">
+                    <h2 class="text-3xl main-text font-semibold mb-4">About Us</h2>
+                    <p class="text-slate-300 mb-3">We are dedicated to helping you improve your typing skills with fun
+                        and engaging tests.</p>
+                    <p class="text-slate-300 max-w-3xl mx-auto">Whether you're a beginner or an experienced typist, our
+                        app provides a variety of tests to challenge and enhance your typing speed and accuracy.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="py-14" id="features">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10 ">
+                    <h2 class="text-3xl main-text font-semibold mb-4">Features</h2>
+                    <p class="text-slate-300 max-w-2xl mx-auto">Our app offers a thoughtful set of tools to help you
+                        build speed, accuracy, and confidence with every test.</p>
+                </div>
+
+                <div class="grid gap-8 md:grid-cols-3">
+                    <div class="glass-card p-6 feature-box transition">
+                        <h3 class="text-xl main-text font-semibold mb-3">Variety of Tests</h3>
+                        <p class="text-slate-300">Choose from different types of typing tests to challenge yourself and
+                            track your progress.</p>
+                    </div>
+
+                    <div class="glass-card p-6 feature-box transition">
+                        <h3 class="text-xl main-text font-semibold mb-3">Progress Tracking</h3>
+                        <p class="text-slate-300">Monitor your typing speed and accuracy over time with detailed
+                            feedback and charts.</p>
+                    </div>
+
+                    <div class="glass-card p-6 feature-box transition">
+                        <h3 class="text-xl main-text font-semibold mb-3">User-Friendly Interface</h3>
+                        <p class="text-slate-300">Enjoy a clean, intuitive interface that makes taking typing tests easy
+                            and enjoyable.</p>
+                    </div>
+
+                    <div class="glass-card p-6 feature-box transition">
+                        <h3 class="text-xl main-text font-semibold mb-3">Customizable Tests</h3>
+                        <p class="text-slate-300">Select from different difficulty levels and durations that match your
+                            learning pace.</p>
+                    </div>
+
+                    <div class="glass-card p-6 feature-box transition">
+                        <h3 class="text-xl main-text font-semibold mb-3">Real-Time Feedback</h3>
+                        <p class="text-slate-300">Get instant feedback on speed, accuracy, and areas for improvement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="py-14" id="contact">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl main-text font-semibold mb-4">Contact Us</h2>
+                    <p class="text-slate-300">Have questions or feedback? Reach out to us!</p>
+                </div>
+
+                <div class="grid gap-8 md:grid-cols-2">
+                    <div class="glass-card p-8">
+                        <h3 class="text-2xl main-text font-semibold mb-4">Contact Info</h3>
+                        <p class="text-slate-300 mb-4">Feel free to reach out to us using the contact details below.</p>
+                        <div class="space-y-4 text-left text-slate-200">
+                            <div>
+                                <h4 class="font-semibold">Email</h4>
+                                <p>support@typingtestapp.com</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Address</h4>
+                                <p>123 Typing Lane, Keyboard City, TX 75001</p>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold">Office Hours</h4>
+                                <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="glass-card p-8">
+                        <h3 class="text-2xl main-text font-semibold mb-4">Send Us a Message</h3>
+                        <input type="text" placeholder="Your Name"
+                            class="w-full mb-4 rounded-3xl border border-white/10 bg-white/5 px-4 py-3 text-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-500/25">
+                        <input type="email" placeholder="Your Email"
+                            class="w-full mb-4 rounded-3xl border border-white/10 bg-white/5 px-4 py-3 text-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-500/25">
+                        <textarea placeholder="Your Message" rows="6"
+                            class="w-full mb-4 rounded-3xl border border-white/10 bg-white/5 px-4 py-3 text-white focus:border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-500/25"></textarea>
+                        <button type="submit"
+                            class="w-full rounded-3xl bg-[#1c91ee] px-6 py-3 text-base font-semibold text-white transition hover:bg-blue-500/35">Send
+                            Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-panel glass-panel py-6 px-4">
+        <div class="container mx-auto text-center">
+            <p class="text-slate-400">&copy; 2023 Typing Test App. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" class="css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-zinc-950 text-white  ">
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+    <!-- Navbar -->
+    <nav class="border-b border-zinc-800 glass-panel sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-4">
+            <h1 class="text-3xl font-bold">
+                Typing Test
+            </h1>
+            <button id="nav-toggle" aria-controls="nav-links" aria-expanded="false"
+                class="md:hidden inline-flex items-center justify-center rounded-2xl border border-white/10 bg-white/5 p-3 text-white transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-blue-500/40">
+                <span class="sr-only">Open navigation menu</span>
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 7h16M4 12h16M4 17h16"></path>
+                </svg>
+            </button>
+            <div id="nav-links" class="hidden w-full md:flex md:w-auto md:items-center md:justify-end gap-6 text-sm text-slate-200">
+                <a href="/test.html">Test</a>
+                <a href="/profile.html">Profile</a>
+                <button id="logoutBtn" class="bg-red-600 px-5 py-2 rounded-xl">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main -->
+    <div class="max-w-7xl mx-auto px-6 py-10">
+        <!-- Welcome -->
+        <div class="mb-10">
+            <h1 id="welcomeText" class="text-4xl font-bold"> Welcome Back 👋 </h1>
+
+            <p class="text-zinc-400 mt-2">
+                Here's your typing performance overview.
+            </p>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid md:grid-cols-4 gap-6">
+            <div class="glass-panel p-6 rounded-3xl">
+                <p class="text-zinc-400">
+                    Total Tests
+                </p>
+
+                <h2 id="totalTests" class="text-4xl font-bold mt-3">
+                    --
+                </h2>
+            </div>
+
+            <div class="glass-panel p-6 rounded-3xl">
+                <p class="text-zinc-400">
+                    Best WPM
+                </p>
+
+                <h2 id="bestWpm" class="text-4xl font-bold mt-3">
+                    --
+                </h2>
+            </div>
+
+            <div class="glass-panel p-6 rounded-3xl">
+                <p class="text-zinc-400">
+                    Average WPM
+                </p>
+
+                <h2 id="averageWpm" class="text-4xl font-bold mt-3">--</h2>
+            </div>
+
+            <div class="glass-panel p-6 rounded-3xl">
+                <p class="text-zinc-400">
+                    Best Accuracy
+                </p>
+
+                <h2 id="bestAccuracy" class="text-4xl font-bold mt-3">
+                    --
+                </h2>
+            </div>
+        </div>
+
+        <!-- Recent Tests -->
+        <div class="mt-12">
+            <h2 class="text-3xl font-bold mb-6"> Recent Tests </h2>
+            <div class="glass-panel rounded-3xl overflow-hidden ">
+                <table class="w-full">
+                    <thead>
+                        <tr class="border-b border-zinc-800">
+                            <th class="p-5 text-left">Type</th>
+                            <th class="p-5 text-left">Time</th>
+                            <th class="p-5 text-left">WPM</th>
+                            <th class="p-5 text-left">Accuracy</th>
+                            <th class="p-5 text-left">Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recentTestsBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/dashboard.js"></script>
+</body>
+
+</html>
